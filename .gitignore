@@ -1,0 +1,16 @@
+# Large local source PDFs and extracted images.
+*.pdf
+20??/
+candidate_statement_pages_2024_clean/
+圖片萃取_第一版/
+圖片萃取保存版/
+
+# Local assistant/editor settings.
+.claude/
+
+# Python/cache noise.
+__pycache__/
+*.py[cod]
+
+# Temporary Office files.
+~$*.xlsx
