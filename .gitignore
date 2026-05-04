@@ -14,3 +14,29 @@ __pycache__/
 
 # Temporary Office files.
 ~$*.xlsx
+
+# Generated extraction/review outputs.
+*.xlsx
+*.csv
+*.json
+*.jsonl
+*.png
+*.jpg
+*.jpeg
+*.jpx
+*_review_images/
+vision_review*/
+diagnostic_*/
+production_2024_full_codex_vision/
+production_2024_full_aborted_ocr_*/
+p3_visual_review_working_crops/
+p5_visual_review_working_contact_sheets/
+codex_temp_visual_crops/
+debug_*
+write_test.txt
+pycache_working/
+
+# Generated review ledgers and temporary summaries.
+*EXCEL_WRITEBACK_LEDGER*.md
+P2_VISUAL_REVIEW_BATCH_*_SUMMARY.md
+P2_VISUAL_REVIEW_POLICY_NOTES.md
